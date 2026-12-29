@@ -207,6 +207,6 @@ test("only the site's own pages may call from a browser", async (t) => {
   const { base } = await start(t);
   const allowed = async (origin: string) =>
     (await fetch(`${base}/product`, { headers: { origin } })).headers.get("access-control-allow-origin");
-  assert.equal(await allowed("https://brand-shop-10-b5fbc.web.app"), "https://brand-shop-10-b5fbc.web.app");
+  assert.equal(await allowed("https://gadgetgalaxy.web.app"), "https://gadgetgalaxy.web.app");
   assert.equal(await allowed("https://evil.test"), null);
 });

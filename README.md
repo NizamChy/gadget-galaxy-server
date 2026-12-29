@@ -1,6 +1,6 @@
 # Gadget Galaxy - Server
 
-REST API for [Gadget Galaxy](https://brand-shop-10-b5fbc.web.app), a small electronics shop.
+REST API for [Gadget Galaxy](https://gadgetgalaxy.web.app), a small electronics shop.
 Client: [gadget-galaxy-client](https://github.com/NizamChy/gadget-galaxy-client).
 
 Node 22, TypeScript, Express 5, Zod, MongoDB. Hosted on Vercel.
